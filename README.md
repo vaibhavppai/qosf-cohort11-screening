@@ -102,9 +102,9 @@ All functions live in `src/quantum_states.py`.
 * `bell_state_phi_plus()`
 
   * Constructs the Bell state
-    [
+    $$[
     |\Phi^+\rangle = \frac{|00\rangle + |11\rangle}{\sqrt{2}}
-    ]
+    ]$$
   * Uses tensor products: builds `|00>` and `|11>`, adds them, then normalizes.
 
 
