@@ -97,7 +97,7 @@ All functions live in `src/quantum_states.py`.
 * `kron_n(*vectors)`
 
   * Computes the **Kronecker (tensor) product** of any number of vectors.
-  * Example: `kron_n(KET_0, KET_1)` → `|0> ⊗ |1>` → `[0, 1, 0, 0]^T`.
+  * Example: `kron_n(KET_0, KET_1)` -> `|0> ⊗ |1>` -> `[0, 1, 0, 0]^T`.
 
 * `bell_state_phi_plus()`
 
